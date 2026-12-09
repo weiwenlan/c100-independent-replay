@@ -1,0 +1,190 @@
+== ..\roehrig\unit-equilateral-density\certificate.json
+   patch Planar probe: n=18, nonzero terms=4933
+   unit equilateral triangles: 13
+   K=107284231, H(0)=-7284233, distinct pair radii=20, higher congruence classes=1792 (all sum to 0)
+   admissible masks=88830, B=55408608
+   H(t) >= a=-7284494 on [0,512] in 2007 intervals (min slack 5.383); tail sum|w|/sqrt(rT)=5.68912e+06 <= 7284494
+   density margin at u=554087/1000000: 26405356331509/1000000000000 (~26.405356)  PASS
+== ..\c100-triangle-certificate\c100_p21_final.json
+   patch P21_hi_all: n=21, nonzero terms=27422
+   unit equilateral triangles: 20
+   K=100000000, H(0)=342680967, distinct pair radii=20, higher congruence classes=10999 (all sum to 0)
+   admissible masks=435768, B=148162899
+   H(t) >= a=-46965351 on [0,512] in 1889 intervals (min slack 9.294); tail sum|w|/sqrt(rT)=3.32694e+07 <= 46965351
+   density margin at u=276167/500000: 56574092087351/125000000000 (~452.592737)  PASS
+== C:\Users\WENLAN~1\AppData\Local\Temp\erik_p21_deadcenter.json
+   patch P21_DeadCenter: n=21, nonzero terms=17013
+   unit equilateral triangles: 16
+   K=9999999, H(0)=99119544, distinct pair radii=26, higher congruence classes=6940 (all sum to 0)
+   admissible masks=559888, B=33213065
+   H(t) >= a=-10493067 on [0,512] in 1468 intervals (min slack 21.15); tail sum|w|/sqrt(rT)=9.30822e+06 <= 10493067
+   density margin at u=69089/125000: 433794293731/15625000000 (~27.762835)  PASS
+== C:\Users\WENLAN~1\AppData\Local\Temp\erik_p20_swap2.json
+   patch P20_Swap2_C1_C2: n=20, nonzero terms=17780
+   unit equilateral triangles: 13
+   K=10000000, H(0)=101516860, distinct pair radii=26, higher congruence classes=7417 (all sum to 0)
+   admissible masks=325224, B=34022942
+   H(t) >= a=-10273070 on [0,512] in 1352 intervals (min slack 1338); tail sum|w|/sqrt(rT)=9.26537e+06 <= 10273070
+   density margin at u=5529/10000: 814520113/10000000 (~81.452011)  PASS
+[
+ {
+  "file": "..\\roehrig\\unit-equilateral-density\\certificate.json",
+  "n": 18,
+  "triangles": 13,
+  "K": 107284231,
+  "H0": -7284233,
+  "a": -7284494,
+  "B": 55408608,
+  "argmax_mask": 108984,
+  "radii": 20,
+  "classes": 1792,
+  "intervals": 2007,
+  "u": "554087/1000000",
+  "margin": "26405356331509/1000000000000",
+  "pair_weights_144r2": {
+   "144+0*sqrt33": 26937240,
+   "216+24*sqrt33": -793573,
+   "216-24*sqrt33": -399292,
+   "288+48*sqrt33": -17191044,
+   "288-48*sqrt33": 4046889,
+   "360+24*sqrt33": -13793526,
+   "360-24*sqrt33": -4438483,
+   "432+0*sqrt33": -5997826,
+   "504+72*sqrt33": -6938224,
+   "504-72*sqrt33": 2150466,
+   "576+48*sqrt33": 2255771,
+   "576+0*sqrt33": 8201527,
+   "576-48*sqrt33": 8524881,
+   "648+72*sqrt33": -9235567,
+   "648-72*sqrt33": 12711985,
+   "720+96*sqrt33": 846179,
+   "720+0*sqrt33": 6290180,
+   "720-96*sqrt33": -15952106,
+   "864+48*sqrt33": -5756222,
+   "864-48*sqrt33": 1246512
+  }
+ },
+ {
+  "file": "..\\c100-triangle-certificate\\c100_p21_final.json",
+  "n": 21,
+  "triangles": 20,
+  "K": 100000000,
+  "H0": 342680967,
+  "a": -46965351,
+  "B": 148162899,
+  "argmax_mask": 668859,
+  "radii": 20,
+  "classes": 10999,
+  "intervals": 1889,
+  "u": "276167/500000",
+  "margin": "56574092087351/125000000000",
+  "pair_weights_144r2": {
+   "144+0*sqrt33": 215393093,
+   "216+24*sqrt33": 21574893,
+   "216-24*sqrt33": 834261,
+   "288+48*sqrt33": -56038185,
+   "288-48*sqrt33": 21948052,
+   "360+24*sqrt33": -45834413,
+   "360-24*sqrt33": 11711497,
+   "432+0*sqrt33": -10056938,
+   "504+72*sqrt33": -15981548,
+   "504-72*sqrt33": -8158301,
+   "576+48*sqrt33": 22047181,
+   "576+0*sqrt33": 66730441,
+   "576-48*sqrt33": 53206312,
+   "648+72*sqrt33": -31969314,
+   "648-72*sqrt33": 66753429,
+   "720+96*sqrt33": 36635021,
+   "720+0*sqrt33": 65667870,
+   "720-96*sqrt33": -83096433,
+   "864+48*sqrt33": -23568308,
+   "864-48*sqrt33": 34882357
+  }
+ },
+ {
+  "file": "C:\\Users\\WENLAN~1\\AppData\\Local\\Temp\\erik_p21_deadcenter.json",
+  "n": 21,
+  "triangles": 16,
+  "K": 9999999,
+  "H0": 99119544,
+  "a": -10493067,
+  "B": 33213065,
+  "argmax_mask": 1717435,
+  "radii": 26,
+  "classes": 6940,
+  "intervals": 1468,
+  "u": "69089/125000",
+  "margin": "433794293731/15625000000",
+  "pair_weights_144r2": {
+   "144+0*sqrt33": 50394071,
+   "216+24*sqrt33": -1059001,
+   "216-24*sqrt33": -3612925,
+   "288+48*sqrt33": -14651770,
+   "288-48*sqrt33": 9577783,
+   "360+24*sqrt33": -7456852,
+   "360-24*sqrt33": 1898273,
+   "432+0*sqrt33": -1880202,
+   "504+72*sqrt33": -2978792,
+   "504-72*sqrt33": 6499033,
+   "576+48*sqrt33": 2788865,
+   "576+0*sqrt33": 10944231,
+   "576-48*sqrt33": 11708748,
+   "648+72*sqrt33": -5869727,
+   "648-72*sqrt33": 28420562,
+   "720+96*sqrt33": 2751581,
+   "720+0*sqrt33": 12907600,
+   "720-96*sqrt33": -15873890,
+   "864+48*sqrt33": -5220268,
+   "864-48*sqrt33": 5025643,
+   "864-96*sqrt33": 2476351,
+   "864-144*sqrt33": 14625396,
+   "1152-192*sqrt33": -3038298,
+   "1224-120*sqrt33": 1869166,
+   "1296-96*sqrt33": 10603,
+   "1368-216*sqrt33": -1136637
+  }
+ },
+ {
+  "file": "C:\\Users\\WENLAN~1\\AppData\\Local\\Temp\\erik_p20_swap2.json",
+  "n": 20,
+  "triangles": 13,
+  "K": 10000000,
+  "H0": 101516860,
+  "a": -10273070,
+  "B": 34022942,
+  "argmax_mask": 406715,
+  "radii": 26,
+  "classes": 7417,
+  "intervals": 1352,
+  "u": "5529/10000",
+  "margin": "814520113/10000000",
+  "pair_weights_144r2": {
+   "144+0*sqrt33": 48756073,
+   "216+24*sqrt33": -1756455,
+   "216-24*sqrt33": -4863635,
+   "288+48*sqrt33": -12412689,
+   "288-48*sqrt33": 6995203,
+   "360+24*sqrt33": -7818589,
+   "360-24*sqrt33": -2687563,
+   "432+0*sqrt33": -628860,
+   "504+72*sqrt33": -1014136,
+   "504-72*sqrt33": 9976914,
+   "576+48*sqrt33": 1575438,
+   "576+0*sqrt33": 11040219,
+   "576-48*sqrt33": 10341009,
+   "648+72*sqrt33": -4935502,
+   "648-72*sqrt33": 29555172,
+   "720+96*sqrt33": 3172768,
+   "720+0*sqrt33": 8627321,
+   "720-96*sqrt33": -15345886,
+   "864+48*sqrt33": -2956374,
+   "864-48*sqrt33": 4883999,
+   "864-144*sqrt33": 20900929,
+   "1152-144*sqrt33": 4115571,
+   "1152-192*sqrt33": -1971347,
+   "1296-96*sqrt33": 29,
+   "1368-216*sqrt33": -2031853,
+   "1512-216*sqrt33": -896
+  }
+ }
+]
